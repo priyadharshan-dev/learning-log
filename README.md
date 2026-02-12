@@ -7,3 +7,9 @@ This log focuses on:
 - Project building insights
 - Workflow improvements
 
+### Day 2
+
+- Learned How  Git commits work
+- Understood staging vs commiting
+- Practised small, intentional changes
+
