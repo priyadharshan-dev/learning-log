@@ -13,3 +13,8 @@ This log focuses on:
 - Understood staging vs commiting
 - Practised small, intentional changes
 
+### Day 3
+
+- Installed git locally
+- Cloned a repository
+- Make my first commit and push
