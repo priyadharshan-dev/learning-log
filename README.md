@@ -18,3 +18,5 @@ This log focuses on:
 - Installed git locally
 - Cloned a repository
 - Make my first commit and push
+
+- repeated git workflow to build memory
