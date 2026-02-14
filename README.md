@@ -20,3 +20,8 @@ This log focuses on:
 - Make my first commit and push
 
 - repeated git workflow to build memory
+
+### Day 4
+
+- Repeated the git workflow to build muscle memory
+- The process is starting to feel familiar
